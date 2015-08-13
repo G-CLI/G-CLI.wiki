@@ -16,5 +16,5 @@ n char message contents.
 
 Available message types will be:
 
-EXIT - Exit the process. The message contents is an I32 exit code.
-OUTP - Write to the console. The message contents are a string to be written to the console.
+* EXIT - Exit the process. The message contents is an I32 exit code.
+* OUTP - Write to the console. The message contents are a string to be written to the console.
