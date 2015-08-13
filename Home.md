@@ -4,7 +4,9 @@
 
 ## LabVIEW-CLI -> LabVIEW Command Line Parameters
 
-`--cli-port [port number]` - Which TCP port to connect back to the command line agent on.
+`-p:[port number]` - Which TCP port to connect back to the command line agent on.
+
+Followed by any additional custom parameters.
 
 ## Message Format
 
