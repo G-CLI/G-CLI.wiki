@@ -1,8 +1,17 @@
-****Welcome to the LabVIEW-CLI wiki!
+#Welcome to the LabVIEW-CLI wiki!
 
-# Dev Docs
+## Command Line Arguments
 
-## LabVIEW-CLI -> LabVIEW Command Line Parameters
+last argument (or last before -- if user arguments) is what to launch.
+-v: Verbose mode.
+--no-launch: Doesn't launch anything automatically, you must run your software manually.
+--lv-exe: LabVIEW Executable to use. Defaults to LV 2014 atm otherwise.
+
+Any arguments after -- are passed to the application.
+
+## Dev Docs
+
+### LabVIEW-CLI -> LabVIEW Command Line Parameters
 
 `-p:[port number]` - Which TCP port to connect back to the command line agent on.
 
