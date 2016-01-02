@@ -3,9 +3,12 @@
 ## Command Line Arguments
 
 last argument (or last before -- if user arguments) is what to launch.
+
 -v: Verbose mode.
+
 --no-launch: Doesn't launch anything automatically, you must run your software manually.
---lv-exe: LabVIEW Executable to use. Defaults to LV 2014 atm otherwise.
+
+--lv-exe: LabVIEW Executable to use. Defaults to LV 2014 32 bit default path at the minute.
 
 Any arguments after -- are passed to the application.
 
