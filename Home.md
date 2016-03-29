@@ -1,5 +1,9 @@
 #Welcome to the LabVIEW-CLI wiki!
 
+## Launching
+
+When installed with the supplied installer the application is added to Windows path variable so you can launch it from any command line using `labview-cli`
+
 ## Command Line Arguments
 
 last argument (or last before -- if user arguments) is what to launch.
