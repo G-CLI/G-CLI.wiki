@@ -4,17 +4,14 @@
 
 When installed with the supplied installer the application is added to Windows path variable so you can launch it from any command line using `labview-cli`
 
-## Command Line Arguments
+## Usage
 
-last argument (or last before -- if user arguments) is what to launch.
+See the [read me](https://github.com/JamesMc86/LabVIEW-CLI/blob/master/README.md) for up to date command line argument options.
 
--v: Verbose mode.
+For this to work with your code you should:
 
---no-launch: Doesn't launch anything automatically, you must run your software manually.
-
---lv-exe: LabVIEW Executable to use. Defaults to LV 2014 32 bit default path at the minute.
-
-Any arguments after -- are passed to the application.
+1. Make sure LabVIEW is not already running. If LabVIEW is already running we cannot send the required arguments (including our internal arguments) to the program. Using the --kill flag ensures that LabVIEW has closed from previous runs of this tool.
+2. If you are calling a VI make sure it is set to run when loaded in VI Properties > Execution. Otherwise nothing will happen until someone hits the run button.
 
 ## Dev Docs
 
