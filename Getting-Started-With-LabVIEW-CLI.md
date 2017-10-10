@@ -56,3 +56,9 @@ A major use case for this toolkit is in continuous integration systems. This too
 
 * LabVIEW CLI Common Steps. Github: https://github.com/LabVIEW-DCAF/buildsystem/.
 * Command Line Tools for LabVIEW. Github: https://github.com/chinghwayu/Command-Line-Tools
+
+## What About The LabVIEW 2018 CLI Tool?
+
+NI pre-announced that they will be shipping some tools for CI in LabVIEW 2018 (see https://labviewguru.com/2017/10/09/continuous-integration-ci-improvements-in-labview-2018/). We don't know much yet (as it hasn't been released) but it appears to use the CLI common steps library from above packaged with a similar tool for launching them.
+
+For now we will continue to develop this tool as it is already a proven solution available today. We will keep an eye on what is released and understand if this tool adds any value or flexibility over what is included natively.
