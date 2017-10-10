@@ -1,0 +1,58 @@
+# Basics
+
+LabVIEW CLI is a command line tool which communicates with a special library in your LabVIEW application or VI in order to add the ability to return standard output and exit codes which is very difficult or impossible otherwise.
+
+## VI Setup
+
+The VI you can should:
+
+1. Have the LabVIEW CLI library included to initiate the connection to the command line and communicate back to it. This is a very simple API with a connect, write and exit (with exit code) pattern.
+2. Be setup to run on launch (if being run as a VI, not an executable).
+
+As this suggests you can use this to call VIs in the LabVIEW environment OR once built into an executable.
+
+## Launching a VI
+
+Before launching a VI you should ensure:
+
+1. The version of LabVIEW you want to use is closed. LabVIEW-CLI must launch it from scratch to pass in the connection details.
+2. LabVIEW will launch without any dialogs. The best thing is to open the VI manually and see if any dialogs come up. Examples are missing VIs or licensing dialogs. These will stop LabVIEW from running your code and must be corrected first.
+
+To launch a VI in LabVIEW 2014 you then enter the command `labview-cli --lv-ver 2014 "C:\nameofvi.vi"`. For the 64 bit version add the --x64 flag e.g. `labview-cli --lv-ver 2014 --x64 "C:\nameofvi.vi"`
+
+To launch a VI which has been built into an executable you can just provide the exe path e.g. `labview-cli "C:\nameofvi.exe"`. The program will detect the .exe extension and launch it directly (note: there was a bug in this in at least v1.4-v1.5. Update to v1.5.1 to use this mode).
+
+If you want to provide your own command line parameters to your VI place them after a -- e.g. `labview-cli --lv-ver 2014 "C:\nameofvi.vi" -- "parameter 1" "parameter 2"`. The quote marks tell Windows to ignore the spaces so it doesn't generate 4 parameters.
+
+# Full Command Line Interface
+
+The command line contains a number of settings you can use for more advanced features:
+
+`labview-cli [options] launch-vi [-- application arguments]`
+
+last argument (or last before -- if user arguments) is what to launch.
+
+--version: Prints the program version and exits. Useful for checking the install is correct.
+
+-v: Verbose mode. Very useful for debugging problems.
+
+--no-launch: Doesn't launch anything automatically, you must run your software manually. Overrides --timeout to -1.
+
+--lv-exe: LabVIEW Executable to use. Only require if --lv-ver won't detect your LabVIEW install for some reason.
+
+--lv-ver: LabVIEW version to use instead of specifying execution e.g. 2015
+
+--x64: Launch in 64 bit LabVIEW
+
+--timeout: Maximum time (in ms) to wait for the LabVIEW program to connect to the CLI (-1 = Infinity).
+
+--kill: Forces the LabVIEW process to exit after the CLI receives a return code/error. Useful in CI systems to ensure LabVIEW has fully closed on completion.
+
+Any arguments after -- are passed to the application.
+
+# Continuous Integration
+
+A major use case for this toolkit is in continuous integration systems. This toolkit is intentionally simple and does not include any specific steps to allow developers to create their own tools. If you are interested in this you can use the following tools from the web:
+
+* LabVIEW CLI Common Steps. Github: https://github.com/LabVIEW-DCAF/buildsystem/.
+* Command Line Tools for LabVIEW. Github: https://github.com/chinghwayu/Command-Line-Tools
