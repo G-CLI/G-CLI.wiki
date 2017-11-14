@@ -6,7 +6,9 @@ LabVIEW CLI is a command line tool which communicates with a special library in 
 
 The VI you call should:
 
-1. Have the LabVIEW CLI library included to initiate the connection to the command line and communicate back to it. This is a very simple API with a connect, write and exit (with exit code) pattern.
+1. Have the LabVIEW CLI library included to initiate the connection to the command line and communicate back to it. This is a very simple API with a connect, write and exit (with exit code) pattern.  
+![CLI Example](https://forums.ni.com/legacyfs/online/197789_CLI.png)
+
 2. Be setup to run on launch (if being run as a VI, not an executable).
 
 As this suggests you can use this to call VIs in the LabVIEW environment OR once built into an executable.
