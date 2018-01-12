@@ -35,3 +35,9 @@ Available message types will be:
 * OUTP - Write to the console. The message contents are a string to be written to the console.
 
 The maximum length of data payload is 8992 bytes (9000 - overheads). Longer messages should be split across multiple messages.
+
+## Integration Tests
+
+A batch file has been created which calls some VIs to allow for some integration testing. The file is \Integration Tests\Run Integration Tests.bat and it can be called either without arguments to use the installed version or you can add a folder to find the labview-cli.exe.
+
+For example, in CI if we want to call it against the latest build we call "Run Integration Tests.bat" "..\C Sharp Source\LabVIEW CLI\bin\release\"
