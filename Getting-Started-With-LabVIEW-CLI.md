@@ -40,7 +40,7 @@ last argument (or last before -- if user arguments) is what to launch.
 
 --no-launch: Doesn't launch anything automatically, you must run your software manually. Overrides --timeout to -1.
 
---lv-exe: LabVIEW Executable to use. Only require if --lv-ver won't detect your LabVIEW install for some reason.
+--lv-exe: **DEPRECATED IN 2.0** LabVIEW Executable to use. Only require if --lv-ver won't detect your LabVIEW install for some reason.
 
 --lv-ver: LabVIEW version to use instead of specifying execution e.g. 2015
 
