@@ -23,6 +23,14 @@ To launch a VI which has been built into an executable you can just provide the 
 
 If you want to provide your own command line parameters to your VI place them after a -- e.g. `g-cli --lv-ver 2014 "C:\nameofvi.vi" -- "parameter 1" "parameter 2"`. The quote marks tell Windows to ignore the spaces so it doesn't generate 4 parameters.
 
+## Demo
+
+There is an example VI that ships with the tool for you to try it out. To launch it call:
+
+`g-cli --lv-ver <LABVIEW_VERSION> "<LABVIEW_DIR>\examples\Wiresmith Technology\G CLI\CLI Demo.vi" -- "demo 1" "demo 2"`
+
+Then run the VI when it launches. This does not have auto-run set intentionally so you can see what happens if the code doesn't run (the interface times out) and can easily inspect the code.
+
 # Full Command Line Interface
 
 The command line contains a number of settings you can use for more advanced features:
