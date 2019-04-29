@@ -11,3 +11,5 @@ The folder containing the code has changed from <vi.lib>/Wiresmith Technology/La
 # Command Line Command
 
 The new tool is now called g-cli to be called from the command line. However it will continue to work with labview-cli. For new scripts though I recommend moving to g-cli in case we have to remove the labview-cli link in the future.
+
+You may need to restart any CI tools or other callers so they recognise the change in the path variables.
