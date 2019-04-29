@@ -1,36 +1,33 @@
 # Basics
 
-LabVIEW CLI is a command line tool which communicates with a special library in your LabVIEW application or VI in order to add the ability to return standard output and exit codes which is very difficult or impossible otherwise.
+G CLI is a command line tool which communicates with a special library in your LabVIEW application or VI in order to add the ability to return standard output and exit codes which is very difficult or impossible otherwise.
 
 ## VI Setup
 
 The VI you call should:
 
-1. Have the LabVIEW CLI library included to initiate the connection to the command line and communicate back to it. This is a very simple API with a connect, write and exit (with exit code) pattern.  
+1. Have the G CLI library included to initiate the connection to the command line and communicate back to it. This is a very simple API with a connect, write and exit (with exit code) pattern.  
 ![CLI Example](https://forums.ni.com/legacyfs/online/197789_CLI.png)
 
-2. Be setup to run on launch (if being run as a VI, not an executable).
+2. Be set up to run on launch (if being run as a VI, not an executable).
 
 As this suggests you can use this to call VIs in the LabVIEW environment OR once built into an executable.
 
 ## Launching a VI
 
-Before launching a VI you should ensure:
+Before launching a VI you should ensure LabVIEW will launch without any dialogs. The best thing is to open the VI manually and see if any dialogs come up. Examples are missing VIs or licensing dialogs. These will stop LabVIEW from running your code and must be corrected first.
 
-1. The version of LabVIEW you want to use is closed. LabVIEW-CLI must launch it from scratch to pass in the connection details.
-2. LabVIEW will launch without any dialogs. The best thing is to open the VI manually and see if any dialogs come up. Examples are missing VIs or licensing dialogs. These will stop LabVIEW from running your code and must be corrected first.
+To launch a VI in LabVIEW 2014 you then enter the command `g-cli --lv-ver 2014 "C:\nameofvi.vi"`. For the 64 bit version add the --x64 flag e.g. `labview-cli --lv-ver 2014 --x64 "C:\nameofvi.vi"`
 
-To launch a VI in LabVIEW 2014 you then enter the command `labview-cli --lv-ver 2014 "C:\nameofvi.vi"`. For the 64 bit version add the --x64 flag e.g. `labview-cli --lv-ver 2014 --x64 "C:\nameofvi.vi"`
+To launch a VI which has been built into an executable you can just provide the exe path e.g. `g-cli "C:\nameofvi.exe"`. The program will detect the .exe extension and launch it directly (note: there was a bug in this in at least v1.4-v1.5. Update to v1.5.1 to use this mode).
 
-To launch a VI which has been built into an executable you can just provide the exe path e.g. `labview-cli "C:\nameofvi.exe"`. The program will detect the .exe extension and launch it directly (note: there was a bug in this in at least v1.4-v1.5. Update to v1.5.1 to use this mode).
-
-If you want to provide your own command line parameters to your VI place them after a -- e.g. `labview-cli --lv-ver 2014 "C:\nameofvi.vi" -- "parameter 1" "parameter 2"`. The quote marks tell Windows to ignore the spaces so it doesn't generate 4 parameters.
+If you want to provide your own command line parameters to your VI place them after a -- e.g. `g-cli --lv-ver 2014 "C:\nameofvi.vi" -- "parameter 1" "parameter 2"`. The quote marks tell Windows to ignore the spaces so it doesn't generate 4 parameters.
 
 # Full Command Line Interface
 
 The command line contains a number of settings you can use for more advanced features:
 
-`labview-cli [options] launch-vi [-- application arguments]`
+`g-cli [options] launch-vi [-- application arguments]`
 
 last argument (or last before -- if user arguments) is what to launch.
 
