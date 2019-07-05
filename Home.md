@@ -1,8 +1,8 @@
-#Welcome to the LabVIEW-CLI wiki!
+#Welcome to the G-CLI wiki!
 
 ## Launching
 
-When installed with the supplied installer the application is added to Windows path variable so you can launch it from any command line using `labview-cli`
+When installed with the supplied installer the application is added to Windows path variable so you can launch it from any command line using `g-cli`
 
 ## Usage
 
@@ -23,7 +23,7 @@ Followed by any additional custom parameters.
 
 ## Message Format
 
-Messages only really go from LabVIEW to LabVIEW CLI they are flattened binary and include:
+Messages during operation only really go from LabVIEW to LabVIEW CLI they are flattened binary and include:
 
 32 bit message length.
 4 char message type.
@@ -35,6 +35,13 @@ Available message types will be:
 * OUTP - Write to the console. The message contents are a string to be written to the console.
 
 The maximum length of data payload is 8992 bytes (9000 - overheads). Longer messages should be split across multiple messages.
+
+However we do send a couple of initial messages to the LabVIEW code on startup.
+
+* ARGS - With a payload of tab delimited arguments.
+* CCWD - Working directory as a string.
+
+These messages must be recieved before LabVIEW starts.
 
 ## Integration Tests
 
