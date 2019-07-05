@@ -4,6 +4,7 @@ First, create a VI that does what you want using the CLI library. Avoid dialogs 
 
 Then ensure it runs when opened in VI properties.
 
+
 Finally consider what happens when it ends. Options are:
 
 * Nothing - just leave it open. Generally no harm in this if it is for a server.
@@ -11,6 +12,8 @@ Finally consider what happens when it ends. Options are:
 * Exit LabVIEW - Generally discouraged in CI use cases as it wastes time relaunching LabVIEW.
 
 # Setup Installer
+
+This step is if you want the ability for G CLI to find it automatically in it's search path.
 
 * Try to make sure your tool layout on disk has the main tool at the top level and dependencies in folders.
 * Create a VIPB using VI package manager and enter all your details for the product.
