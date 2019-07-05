@@ -17,7 +17,7 @@ This step is if you want the ability for G CLI to find it automatically in it's 
 
 * Try to make sure your tool layout on disk has the main tool at the top level and dependencies in folders.
 * Create a VIPB using VI package manager and enter all your details for the product.
-* Create a new destination called G CLI Tools. Set the base path to <LabVIEW>\vi.lib and make the subdirectory "G CLI Tools"
+* Create a new destination called G CLI Tools. Set the base path to <LabVIEW>\vi.lib and make the subdirectory "G CLI Tools". You can add your own subdirectory as well. So if your tool is called "tool.vi" and you have it undert "G CLI Tools\wiresmith" it can be called with "wiresmith\tool". This may make sense for a full set of tools.
 * Go to source file settings. Set your tool VI and folders containing subVIs to the G CLI Tools destination.
 * Build and install the package.
 
