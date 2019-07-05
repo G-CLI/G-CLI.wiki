@@ -1,0 +1,23 @@
+# Code and VI Setup
+
+First, create a VI that does what you want using the CLI library. Avoid dialogs or dependency on UIs where possible.
+
+Then ensure it runs when opened in VI properties.
+
+Finally consider what happens when it ends. Options are:
+
+* Nothing - just leave it open. Generally no harm in this if it is for a server.
+* Close the VI - This should get you back to the LabVIEW spash screen.
+* Exit LabVIEW - Generally discouraged in CI use cases as it wastes time relaunching LabVIEW.
+
+# Setup Installer
+
+* Try to make sure your tool layout on disk has the main tool at the top level and dependencies in folders.
+* Create a VIPB using VI package manager and enter all your details for the product.
+* Create a new destination called G CLI Tools. Set the base path to <LabVIEW>\vi.lib and make the subdirectory "G CLI Tools"
+* Go to source file settings. Set your tool VI and folders containing subVIs to the G CLI Tools destination.
+* Build and install the package.
+
+# Testing
+
+Install your package and run G CLI with the name of your VI (it works even without the extension) - it should run successfully.
