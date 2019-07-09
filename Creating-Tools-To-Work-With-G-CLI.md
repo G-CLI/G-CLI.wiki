@@ -1,14 +1,15 @@
 # Code and VI Setup
 
-First, create a VI that does what you want using the CLI library. Avoid dialogs or dependency on UIs where possible.
+First, create a VI that does what you want using the CLI library. Avoid dialogs or dependency on UIs.
 
 Then ensure it runs when opened in VI properties.
+![](https://github.com/JamesMc86/G-CLI/blob/master/docs/run_when_opened.png)
 
 
 Finally consider what happens when it ends. Options are:
 
 * Nothing - just leave it open. Generally no harm in this if it is for a server.
-* Close the VI - This should get you back to the LabVIEW spash screen.
+* Close the VI - This should get you back to the LabVIEW splash screen. This seems to make the most sense as long as you aren't scripting changes that might cause save dialogs.
 * Exit LabVIEW - Generally discouraged in CI use cases as it wastes time relaunching LabVIEW.
 
 # Setup Installer
@@ -18,6 +19,7 @@ This step is if you want the ability for G CLI to find it automatically in it's 
 * Try to make sure your tool layout on disk has the main tool at the top level and dependencies in folders.
 * Create a VIPB using VI package manager and enter all your details for the product.
 * Create a new destination called G CLI Tools. Set the base path to <LabVIEW>\vi.lib and make the subdirectory "G CLI Tools". You can add your own subdirectory as well. So if your tool is called "tool.vi" and you have it undert "G CLI Tools\wiresmith" it can be called with "wiresmith\tool". This may make sense for a full set of tools.
+![](https://github.com/JamesMc86/G-CLI/blob/master/docs/g_cli_tools_destination.png)
 * Go to source file settings. Set your tool VI and folders containing subVIs to the G CLI Tools destination.
 * Build and install the package.
 
