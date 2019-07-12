@@ -18,6 +18,14 @@ Optional parameter -delay which specifies a time delay in ms. Default is 1000ms.
 Example:
 `g-cli --lv-ver 2011 quitLabVIEW -- -delay 500 `
 
+# From the G-CLI Project
+
+These tools are developed by the same people as G CLI and are all open source. Check the release section under code for the latest version.
+
+* LabVIEW Builder - lvBuild - https://github.com/JamesMc86/G-CLI-lvBuild
+* VI Package Manager Interface - https://github.com/JamesMc86/G-CLI-VI-Package-API
+* VI Tester Runner - https://github.com/JamesMc86/G-CLI-VI-Tester-Runner
+
 # Legacy
 
 The follow repos absolutely work, but they don't take advantage of the search integration within G CLI.
