@@ -8,6 +8,7 @@ We would say that `-v` and `-lv-ver` are option labels and `2014` is the value f
 
 # API
 ## Create Option Set
+![](https://github.com/JamesMc86/G-CLI/blob/master/docs/create%20option%20set.png)
 
 This VI initialises the options set ready to parse what is sent to your application. You need to specify the options you support through the input array. In each cluster you can set:
 
@@ -19,6 +20,7 @@ This VI initialises the options set ready to parse what is sent to your applicat
 * Default Value - The default used if this isn't set.
 
 ## Parse Arguments
+![](https://github.com/JamesMc86/G-CLI/blob/master/docs/create%20option%20set.png)
 
 Pass this the options set and the arguments from the command line in order to parse out the different options you used above.
 
@@ -27,11 +29,13 @@ You can access the options later through the option set object. This will flag i
 You can change the label marker input to change how the options are detected. This is a regex input so you can get creative but for ease of use I would recommend sticking to the default `-`. 
 
 ## Get Option Value
+![](https://github.com/JamesMc86/G-CLI/blob/master/docs/get%20option.png)
 
 Use this to access the value for a given option after you have parsed the input.
 
 The key is the key you specified in when configuring the option set. You will get the string value back for that option (which will be the default if un-set) and you can detect if the user actually specified this option (the *set* output).
 
 ## Get Trailing Arguments
+![](https://github.com/JamesMc86/G-CLI/blob/master/docs/get%20trailing%20arguments.png)
 
 This returns an array of all arguments that weren't associated with an option flag during parsing. Commonly these are the key required elements of your API.
