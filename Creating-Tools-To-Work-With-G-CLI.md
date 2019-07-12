@@ -16,11 +16,11 @@ Finally consider what happens when it ends. Options are:
 
 This step is if you want the ability for G CLI to find it automatically in it's search path.
 
-* Try to make sure your tool layout on disk has the main tool at the top level and dependencies in folders.
 * Create a VIPB using VI package manager and enter all your details for the product.
-* Create a new destination called G CLI Tools. Set the base path to <LabVIEW>\vi.lib and make the subdirectory "G CLI Tools". You can add your own subdirectory as well. So if your tool is called "tool.vi" and you have it undert "G CLI Tools\wiresmith" it can be called with "wiresmith\tool". This may make sense for a full set of tools.
+* Create a new destination called G CLI Tools. Set the base path to <LabVIEW>\vi.lib and make the subdirectory "G CLI Tools". You can add your own subdirectory as well. So if your tool is called "tool.vi" and you have it under "G CLI Tools\wiresmith" it can be called with "wiresmith\tool". This may make sense for a full set of tools.
 ![](https://github.com/JamesMc86/G-CLI/blob/master/docs/g_cli_tools_destination.png)
-* Go to source file settings. Set your tool VI and folders containing subVIs to the G CLI Tools destination.
+* Go to source file settings. Set your tool VIs to the G CLI Tools destination.
+* Be sure to include G CLI as a dependent package along with any other dependencies so this becomes a one-shot install.
 * Build and install the package.
 
 # Testing
