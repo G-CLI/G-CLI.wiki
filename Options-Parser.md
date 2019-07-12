@@ -2,7 +2,7 @@ The options parser enables you to create more complex interfaces with optional p
 
 For example if we have an interface like:
 
-` -v -lv-ver 2014 myproject mytarget '
+` -v -lv-ver 2014 myproject mytarget `
 
 We would say that `-v` and `-lv-ver` are option labels and `2014` is the value for the `-lv-ver` option label. `myproject` and `mytarget` are trailing arguments.
 
