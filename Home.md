@@ -8,11 +8,6 @@ When installed with the supplied installer the application is added to Windows p
 
 See the [read me](https://github.com/JamesMc86/LabVIEW-CLI/blob/master/README.md) for up to date command line argument options.
 
-For this to work with your code you should:
-
-1. Make sure LabVIEW is not already running. If LabVIEW is already running we cannot send the required arguments (including our internal arguments) to the program. Using the --kill flag ensures that LabVIEW has closed from previous runs of this tool.
-2. If you are calling a VI make sure it is set to run when loaded in VI Properties > Execution. Otherwise nothing will happen until someone hits the run button.
-
 ## Dev Docs
 
 ### LabVIEW-CLI -> LabVIEW Command Line Parameters
@@ -36,12 +31,12 @@ Available message types will be:
 
 The maximum length of data payload is 8992 bytes (9000 - overheads). Longer messages should be split across multiple messages.
 
-However we do send a couple of initial messages to the LabVIEW code on startup.
+However, we do send a couple of initial messages to the LabVIEW code on startup.
 
 * ARGS - With a payload of tab delimited arguments.
 * CCWD - Working directory as a string.
 
-These messages must be recieved before LabVIEW starts.
+These messages must be received before LabVIEW starts.
 
 ## Integration Tests
 
