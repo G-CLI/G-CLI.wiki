@@ -37,7 +37,7 @@ The command line contains a number of settings you can use for more advanced fea
 
 `g-cli [options] launch-vi [-- application arguments]`
 
-last argument (or last before -- if user arguments) is what to launch.
+last argument (or last before -- if user arguments) is what to launch. This can be a local VI, LabVIEW build executable or it will search in "<vi.lib>\G" CLI Tools for a matching tool.
 
 --version: Prints the program version and exits. Useful for checking the install is correct.
 
@@ -68,6 +68,13 @@ It has been successfully used with Jenkins and Gitlab CI and should support any 
 
 ## What About The LabVIEW 2018 CLI Tool?
 
-NI pre-announced that they will be shipping some tools for CI in LabVIEW 2018 (see https://labviewguru.com/2017/10/09/continuous-integration-ci-improvements-in-labview-2018/). We don't know much yet (as it hasn't been released) but it appears to use the CLI common steps library from above packaged with a similar tool for launching them.
+NI now ships a CLI tool in LabVIEW with some common tools for continuous integration.
 
-For now we will continue to develop this tool as it is already a proven solution available today. We will keep an eye on what is released and understand if this tool adds any value or flexibility over what is included natively.
+We have and will continue to develop this as our ability to iterate faster and having something community-driven (aka developed by the people using it) has shown a number of benefits which should show in greater stability and ease of use.
+
+The key benefits to G CLI currently are:
+
+* Support back to 2011.
+* Supporting libraries for creating tools with custom options and continuous output.
+* Automatic detection of installed LV versions (no need to provide long paths or port numbers)
+* Support for LabVIEW built executables.
