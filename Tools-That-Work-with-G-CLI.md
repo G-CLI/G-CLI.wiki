@@ -26,6 +26,10 @@ These tools are developed by the same people as G CLI and are all open source. C
 * VI Package Manager Interface - https://github.com/JamesMc86/G-CLI-VI-Package-API
 * VI Tester Runner - https://github.com/JamesMc86/G-CLI-VI-Tester-Runner
 
+# Commercial Tools
+
+* Release Automation Tools from Hampel Software Engineering provides CI/CD tools that are powered by G CLI - https://rat.hampel-soft.com
+
 # Legacy
 
 The follow repos absolutely work, but they don't take advantage of the search integration within G CLI.
