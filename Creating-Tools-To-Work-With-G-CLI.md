@@ -9,7 +9,7 @@ Then ensure it runs when opened in VI properties.
 Finally consider what happens when it ends. Options are:
 
 * Nothing - just leave it open. Generally no harm in this if it is for a server.
-* Close the VI - This should get you back to the LabVIEW splash screen. This seems to make the most sense as long as you aren't scripting changes that might cause save dialogs.
+* Close the VI - This should get you back to the LabVIEW splash screen. This seems to make the most sense as long as you aren't scripting changes that might cause save dialogs. (EDIT: This can also trigger a save dialog if an upgraded G CLI causes a recompile, think nothing might be better)
 * Exit LabVIEW - Generally discouraged in CI use cases as it wastes time relaunching LabVIEW.
 
 # Setup Installer
