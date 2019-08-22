@@ -6,7 +6,7 @@ When installed with the supplied installer the application is added to Windows p
 
 ## Usage
 
-See the [read me](https://github.com/JamesMc86/LabVIEW-CLI/blob/master/README.md) for up to date command line argument options.
+See the [Getting Started Guide](https://github.com/JamesMc86/G-CLI/wiki/Getting-Started-With-G-CLI) for up to date command line argument options.
 
 ## Dev Docs
 
