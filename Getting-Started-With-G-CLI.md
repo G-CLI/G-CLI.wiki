@@ -55,6 +55,8 @@ last argument (or last before -- if user arguments) is what to launch. This can 
 
 --kill: Forces the LabVIEW process to exit after the CLI receives a return code/error. Useful in CI systems to ensure LabVIEW has fully closed on completion.
 
+--noSuppressDialogs: By default, we set the unattended flag when launching LabVIEW to reduce the risk of dialogs. Set this to remove that function. (from version 2.2.0)
+
 Any arguments after -- are passed to the application.
 
 # Continuous Integration
