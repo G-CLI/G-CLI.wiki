@@ -39,25 +39,30 @@ The command line contains a number of settings you can use for more advanced fea
 
 last argument (or last before -- if user arguments) is what to launch. This can be a local VI, LabVIEW build executable or it will search in "<vi.lib>\G" CLI Tools for a matching tool.
 
---version: Prints the program version and exits. Useful for checking the install is correct.
+### Basic Flags 
 
--v: Verbose mode. Very useful for debugging problems.
+| flag | description |
+|------|-------------|
+|--version | Prints the program version and exits. Useful for checking the install is correct.|
+| -v or --verbose | Verbose mode. Very useful for debugging problems.|
+|--lv-ver | LabVIEW version to use e.g. 2015 |
+| --x64 | Launch in 64 bit LabVIEW |
+| --timeout | Maximum time (in ms) to wait for the LabVIEW program to connect to the CLI (-1 = Infinity). |
 
---no-launch: Doesn't launch anything automatically, you must run your software manually. Overrides --timeout to -1.
-
---lv-exe: **DEPRECATED IN 2.0** LabVIEW Executable to use. Only require if --lv-ver won't detect your LabVIEW install for some reason.
-
---lv-ver: LabVIEW version to use instead of specifying execution e.g. 2015
-
---x64: Launch in 64 bit LabVIEW
-
---timeout: Maximum time (in ms) to wait for the LabVIEW program to connect to the CLI (-1 = Infinity).
-
---kill: Forces the LabVIEW process to exit after the CLI receives a return code/error. Useful in CI systems to ensure LabVIEW has fully closed on completion.
-
---allowDialogs: By default, we set the unattended flag when launching LabVIEW to reduce the risk of dialogs. Set this to remove that function. (from version 2.2.0)
 
 Any arguments after -- are passed to the application.
+
+### Advanced Usage
+
+
+| flag | description |
+|------|-------------|
+| --kill | Forces the LabVIEW process to exit after the CLI receives a return code/error. Useful in CI systems to ensure LabVIEW has fully closed on completion. |
+| --kill-timeout | Time to wait after exit code before killing LabVIEW process (so it has the chance to close itself). Default 10000ms (10 seconds) (from version 2.3.0) |
+|--no-launch | Doesn't launch anything automatically, you must run your software manually. Overrides --timeout to -1.|
+| --lv-exe | **DEPRECATED IN 2.0** LabVIEW Executable to use. Only require if --lv-ver won't detect your LabVIEW install for some reason. |
+| --allowDialogs | By default, we set the unattended flag when launching LabVIEW to reduce the risk of dialogs. Set this to remove that function. (from version 2.2.0) |
+
 
 # Continuous Integration
 
