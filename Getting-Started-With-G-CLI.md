@@ -17,7 +17,7 @@ As this suggests you can use this to call VIs in the LabVIEW environment OR once
 
 Before launching a VI you should ensure LabVIEW will launch without any dialogs. The best thing is to open the VI manually and see if any dialogs come up. Examples are missing VIs or licensing dialogs. These will stop LabVIEW from running your code and must be corrected first.
 
-To launch a VI in LabVIEW 2014 you then enter the command `g-cli --lv-ver 2014 "C:\nameofvi.vi"`. For the 64 bit version add the --x64 flag e.g. `labview-cli --lv-ver 2014 --x64 "C:\nameofvi.vi"`
+To launch a VI in LabVIEW 2014 you then enter the command `g-cli --lv-ver 2014 "C:\nameofvi.vi"`. For the 64 bit version add the --x64 flag e.g. `g-cli --lv-ver 2014 --x64 "C:\nameofvi.vi"`
 
 To launch a VI which has been built into an executable you can just provide the exe path e.g. `g-cli "C:\nameofvi.exe"`. The program will detect the .exe extension and launch it directly (note: there was a bug in this in at least v1.4-v1.5. Update to v1.5.1 to use this mode).
 
