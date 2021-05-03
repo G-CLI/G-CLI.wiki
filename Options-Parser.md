@@ -20,7 +20,7 @@ This VI initialises the options set ready to parse what is sent to your applicat
 * Default Value - The default used if this isn't set.
 
 ## Parse Arguments
-![](https://github.com/JamesMc86/G-CLI/blob/master/docs/create%20option%20set.png)
+![](https://github.com/JamesMc86/G-CLI/blob/master/docs/parse%20arguments.png)
 
 Pass this the options set and the arguments from the command line in order to parse out the different options you used above.
 
