@@ -26,6 +26,11 @@ These tools are developed by the same people as G CLI and are all open source. C
 * VI Package Manager Interface - https://github.com/JamesMc86/G-CLI-VI-Package-API
 * VI Tester Runner - https://github.com/JamesMc86/G-CLI-VI-Tester-Runner
 
+# Other open source project powered by G CLI
+
+* Caraya-CLI-extension - https://github.com/LabVIEW-Open-Source/Caraya-CLI-extension
+* CLI for Antidoc - https://gitlab.com/wovalab/open-source/cli-for-antidoc
+
 # Commercial Tools
 
 * Release Automation Tools from Hampel Software Engineering provides CI/CD tools that are powered by G CLI - https://rat.hampel-soft.com
