@@ -17,3 +17,7 @@ To be confirmed but I think it will be something like:
 * Default output - only errors.
 * -i flag - informational output - current standard.
 * -v flag - verbose output - current verbose.
+
+### Deprecate Timeout
+
+The `--timeout` flag is now ambiguous with `--kill-timeout`. This will be deprecated in favour of a `--connect-timeout` flag.
