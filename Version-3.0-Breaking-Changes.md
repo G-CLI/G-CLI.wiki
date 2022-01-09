@@ -11,6 +11,8 @@ Mostly, there are just about modernising the minimum requirements and I don't ex
 
 ## Tool Interface
 
+### Output Changes
+
 I want to use this as a opportunity to hide all G-CLI output by default. This has been requested before and seems like a sensible request. A major version change seems a good time to introduce it.
 
 To be confirmed but I think it will be something like:
@@ -21,3 +23,7 @@ To be confirmed but I think it will be something like:
 ### Deprecate Timeout
 
 The `--timeout` flag is now ambiguous with `--kill-timeout`. This will be deprecated in favour of a `--connect-timeout` flag.
+
+### Deprecate `labview-cli` shim
+
+The shim to still allow the old name to be removed.
