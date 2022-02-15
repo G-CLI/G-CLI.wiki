@@ -61,7 +61,7 @@ Any arguments after -- are passed to the application.
 | --kill-timeout | Time to wait after exit code before killing LabVIEW process (so it has the chance to close itself). Default 10000ms (10 seconds) (from version 2.3.0) |
 |--no-launch | Doesn't launch anything automatically, you must run your software manually. Overrides --timeout to -1.|
 | --lv-exe | **DEPRECATED IN 2.0** LabVIEW Executable to use. Only require if --lv-ver won't detect your LabVIEW install for some reason. |
-| --allowDialogs | By default, we set the unattended flag when launching LabVIEW to reduce the risk of dialogs. Set this to remove that function. (from version 2.2.0) |
+| --allowDialogs or --allow-dialogs (v3.0) | By default, we set the unattended flag when launching LabVIEW to reduce the risk of dialogs. Set this to remove that function. Use --allow-dialogs from version 3.0 (from version 2.2.0) |
 
 
 # Continuous Integration
