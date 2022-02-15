@@ -27,3 +27,7 @@ The `--timeout` flag is now ambiguous with `--kill-timeout`. This will be deprec
 ### Deprecate `labview-cli` shim
 
 The shim to still allow the old name to be removed.
+
+### Deprecate No Launch
+
+Its unclear what the use of this is now. All use cases I can think of would launch the app and this increases the software complexity so unless there are significant requirements this will be deprecated as well.
