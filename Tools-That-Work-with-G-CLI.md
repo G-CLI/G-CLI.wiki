@@ -28,8 +28,9 @@ These tools are developed by the same people as G CLI and are all open source. C
 
 # Other open source projects powered by G CLI
 
-* Caraya-CLI-extension - https://github.com/LabVIEW-Open-Source/Caraya-CLI-extension
-* CLI for Antidoc - https://gitlab.com/wovalab/open-source/cli-for-antidoc
+* Caraya-CLI-extension - [Github](https://github.com/LabVIEW-Open-Source/Caraya-CLI-extension)
+* CLI for Antidoc - [Gitlab](https://gitlab.com/wovalab/open-source/cli-for-antidoc) / [VIPM](https://www.vipm.io/package/wovalab_lib_antidoc_cli/)
+* CLI for DQMH modules validation - [Gitlab](https://gitlab.com/dqmhconsortium/open-source/cli-module-validation) /  [VIPM](https://www.vipm.io/package/dqmh_consortium_lib_dqmh_cli_module_validation/)
 
 # Commercial Tools
 
