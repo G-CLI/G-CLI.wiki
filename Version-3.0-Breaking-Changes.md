@@ -3,6 +3,7 @@ This page is an easy way to track and share the expected breaking changes as par
 ## v3.0 New Features
 
 * Standard Error output is now available in write functions.
+* ClearCache tool included in the install.
 
 ## System Requirements
 
