@@ -18,6 +18,15 @@ Optional parameter -delay which specifies a time delay in ms. Default is 1000ms.
 Example:
 `g-cli --lv-ver 2011 quitLabVIEW -- -delay 500 `
 
+## Clear Cache (from v3.0)
+
+Clears the compiled object caches in LabVIEW.
+
+Optionally pass `--user-only` for only the user compiled cache or `--app-builder-only` for just the app builder cache.
+
+Example:
+`g-cli --lv-ver 2011 ClearCache -- --user-only`
+
 # From the G CLI Project
 
 These tools are developed by the same people as G CLI and are all open source. Check the release section under code for the latest version.
