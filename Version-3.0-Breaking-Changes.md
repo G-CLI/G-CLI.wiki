@@ -1,5 +1,9 @@
 This page is an easy way to track and share the expected breaking changes as part of version 3.0.
 
+## v3.0 New Features
+
+* Standard Error output is now available in write functions.
+
 ## System Requirements
 
 These are mostly driven by moving the g-cli tool to Rust for cross platform compatibility.
@@ -31,3 +35,9 @@ The shim to still allow the old name to be removed.
 ### Deprecate No Launch
 
 Its unclear what the use of this is now. All use cases I can think of would launch the app and this increases the software complexity so unless there are significant requirements this will be deprecated as well.
+
+### StdErr Output
+
+The default case for the write functions is still to use StdOut.
+
+However Exit with Error Code will now write the error message to StdErr. This could lead to errors being shown for the command where they weren't before.
