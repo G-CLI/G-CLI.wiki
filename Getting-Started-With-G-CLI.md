@@ -73,6 +73,20 @@ A major use case for this toolkit is in continuous integration systems. This too
 
 It has been successfully used with Jenkins and Gitlab CI and should support any CI tool that can call to the Windows command line.
 
+## Powershell Usage
+
+Powershell does not automatically detect non-zero error codes or standard error outputs as a failure and so some build systems may show the script as passing even after G-CLI reports an error. This is a specific design of powershell and is referred to as a non-terminating error.
+
+For this reason try/catch blocks will not work with these either.
+
+The best recommendation is to check the $? variable such as:
+
+`if(!$?) { Exit $LASTEXITCODE }`
+
+Some tools, such as Gitlab, insert these automatically after your commands (see https://docs.gitlab.com/runner/shells/)
+
+In some 
+
 ## What About The LabVIEW 2018 CLI Tool?
 
 NI now ships a CLI tool in LabVIEW with some common tools for continuous integration.
