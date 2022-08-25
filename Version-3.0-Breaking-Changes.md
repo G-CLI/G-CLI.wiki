@@ -4,6 +4,7 @@ This page is an easy way to track and share the expected breaking changes as par
 
 * Standard Error output is now available in write functions.
 * ClearCache tool included in the install.
+* Support for packed libraries and LLBs.
 
 ## System Requirements
 
