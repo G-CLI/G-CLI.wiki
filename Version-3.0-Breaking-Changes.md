@@ -38,6 +38,10 @@ The shim to still allow the old name to be removed.
 
 Its unclear what the use of this is now. All use cases I can think of would launch the app and this increases the software complexity so unless there are significant requirements this will be deprecated as well.
 
+### Deprecate/Alter 64 bit flag
+
+Right now we set --x64 to request 64 bit but this not clear by its absence. This flag will continue to work but we will add a new flag for --arch 64 or --arch 32. No flags will default to 32 bit to maintain current behaviour.
+
 ### StdErr Output
 
 The default case for the write functions is still to use StdOut.
