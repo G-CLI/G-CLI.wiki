@@ -46,7 +46,8 @@ last argument (or last before -- if user arguments) is what to launch. This can 
 |--version | Prints the program version and exits. Useful for checking the install is correct.|
 | -v or --verbose | Verbose mode. Very useful for debugging problems.|
 |--lv-ver | LabVIEW version to use e.g. 2015 |
-| --x64 | Launch in 64 bit LabVIEW |
+| --x64 (will be deprecated) | Launch in 64 bit LabVIEW |
+| --arch | 32 or 64 to define the bitness of LabVIEW to launch (since v3.0.0) |
 | --timeout | Maximum time (in ms) to wait for the LabVIEW program to connect to the CLI (-1 = Infinity). |
 
 
