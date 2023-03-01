@@ -86,7 +86,11 @@ The best recommendation is to check the $? variable such as:
 
 Some tools, such as Gitlab, insert these automatically after your commands (see https://docs.gitlab.com/runner/shells/)
 
-In some 
+# Platform Considerations
+
+## Linux
+
+On Linux return codes are in the range of 0-255. Setting exit codes outside of this range will result in exit codes that don't match what is set in LabVIEW.
 
 ## What About The LabVIEW 2018 CLI Tool?
 
