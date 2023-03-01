@@ -21,9 +21,7 @@ Mostly, there are just about modernising the minimum requirements and I don't ex
 
 I want to use this as a opportunity to hide all G-CLI output by default. This has been requested before and seems like a sensible request. A major version change seems a good time to introduce it.
 
-To be confirmed but I think it will be something like:
 * Default output - only errors.
-* -i flag - informational output - current standard.
 * -v flag - verbose output - current verbose.
 
 ### Deprecate Timeout
