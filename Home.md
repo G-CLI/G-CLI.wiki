@@ -1,12 +1,6 @@
 #Welcome to the G-CLI wiki!
 
-## Launching
-
-When installed with the supplied installer the application is added to Windows path variable so you can launch it from any command line using `g-cli`
-
-## Usage
-
-See the [Getting Started Guide](https://github.com/JamesMc86/G-CLI/wiki/Getting-Started-With-G-CLI) for up to date command line argument options.
+The user guide portions of the wiki have moved to http://jamesmc86.github.io/G-CLI/
 
 ## Dev Docs
 
