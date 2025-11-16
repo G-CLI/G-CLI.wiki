@@ -1,6 +1,6 @@
 #Welcome to the G-CLI wiki!
 
-The user guide portions of the wiki have moved to http://jamesmc86.github.io/G-CLI/
+The user guide portions of the wiki have moved to http://g-cli.github.io/G-CLI/
 
 ## Dev Docs
 
